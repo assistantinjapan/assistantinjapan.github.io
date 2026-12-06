@@ -192,7 +192,17 @@ html[lang="ja"] .eyebrow {
 }
 .brand:hover { color: var(--indigo); }
 .brand img,
-.brand svg.mark { width: 38px; height: 38px; flex: none; }
+.brand picture,
+.brand svg.mark { width: 40px; height: auto; flex: none; }
+.brand picture { display: block; }
+.brand picture img { width: 40px; height: auto; }
+.footer .brand picture {
+  background: var(--paper);
+  border-radius: 10px;
+  padding: 3px;
+}
+.thanks .mark-lg,
+img.mark-lg { width: 72px; height: auto; margin-inline: auto; }
 
 .nav {
   display: flex;
@@ -812,6 +822,35 @@ textarea { min-height: 148px; resize: vertical; }
 .page-hero,
 .section {
   position: relative;
+}
+.logo-watermark {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+  right: -4%;
+  top: 6%;
+  width: min(42%, 380px);
+  opacity: 0.1;
+}
+.logo-watermark img { width: 100%; height: auto; }
+.page-hero .logo-watermark { width: min(34%, 280px); top: -8%; opacity: 0.09; }
+.nf .logo-watermark,
+.thanks .logo-watermark {
+  width: min(70%, 280px);
+  right: -8%;
+  top: 8%;
+  opacity: 0.08;
+}
+@media (max-width: 699px) {
+  .logo-watermark {
+    width: 78%;
+    right: -22%;
+    top: auto;
+    bottom: -6%;
+    opacity: 0.075;
+  }
+  .page-hero .logo-watermark { width: 62%; top: auto; bottom: -18%; }
 }
 .hero .wrap,
 .page-hero .wrap,
