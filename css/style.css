@@ -651,6 +651,19 @@ textarea { min-height: 148px; resize: vertical; }
 .footer a { color: #fff; text-decoration: none; }
 .footer a:hover { color: #ffb4a8; text-decoration: underline; }
 .footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
+.fb-links {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0.9rem 0 0;
+}
+.fb-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 650;
+  line-height: 1.35;
+}
+.fb-links svg { width: 18px; height: 18px; flex: none; }
 .footer .brand { color: #fff; margin-bottom: 0.8rem; }
 .footer .brand:hover { color: #fff; }
 .legal {
